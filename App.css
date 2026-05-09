@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom right, #ffdde1, #ee9ca7);
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+}
+
+.button-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.day-button {
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  background: white;
+  color: #e75480;
+  transition: 0.3s;
+}
+
+.day-button:hover {
+  transform: scale(1.05);
+}
+
+.day-button.active {
+  background: #e75480;
+  color: white;
+}
+
+.day-button.locked {
+  background: rgba(255, 255, 255, 0.5);
+  color: white;
+}
+
+.letter-card,
+.locked-card {
+  max-width: 700px;
+  margin: auto;
+  margin-top: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 25px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  text-align: left;
+  animation: fadeIn 0.5s ease;
+}
+
+.letter-card p,
+.locked-card p {
+  white-space: pre-line;
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+.locked-card img {
+  width: 220px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
